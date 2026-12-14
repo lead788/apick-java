@@ -1,0 +1,36 @@
+name: publish-maven
+
+# Maven Central 게시. 태그 v* 를 푸시하면 시험 후 게시한다.
+# 필요한 저장소 비밀값(Secrets): MAVEN_CENTRAL_USERNAME, MAVEN_CENTRAL_PASSWORD(Central Portal 사용자 토큰), GPG_PRIVATE_KEY, GPG_PASSPHRASE.
+# 비밀값이 없으면 이 작업은 건너뛴다. 값은 저장소에 두지 않는다.
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    if: ${{ vars.MAVEN_CENTRAL_ENABLED == 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          server-id: central
+          server-username: MAVEN_CENTRAL_USERNAME
+          server-password: MAVEN_CENTRAL_PASSWORD
+          gpg-private-key: ${{ secrets.GPG_PRIVATE_KEY }}
+          gpg-passphrase: GPG_PASSPHRASE
+      - name: Test and publish
+        run: mvn -B -Prelease deploy
+        env:
+          MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
