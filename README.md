@@ -21,7 +21,7 @@
 <dependency>
   <groupId>com.github.lead788</groupId>
   <artifactId>apick-java</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -29,7 +29,7 @@ Gradle:
 
 ```groovy
 repositories { maven { url 'https://jitpack.io' } }
-dependencies { implementation 'com.github.lead788:apick-java:1.0.0' }
+dependencies { implementation 'com.github.lead788:apick-java:1.0.1' }
 ```
 
 ### Maven Central
@@ -40,7 +40,7 @@ dependencies { implementation 'com.github.lead788:apick-java:1.0.0' }
 <dependency>
   <groupId>io.github.lead788</groupId>
   <artifactId>apick-api</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 
@@ -117,7 +117,7 @@ JitPack (no account needed):
 <dependency>
   <groupId>com.github.lead788</groupId>
   <artifactId>apick-java</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
 </dependency>
 ```
 

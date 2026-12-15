@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 
 - 기관 약어가 든 묶음 호출 3개를 서비스 목록과 메서드에서 뺐다(217개). / Removed three bundle calls from the service list and methods (217 services).
 

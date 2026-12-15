@@ -5,7 +5,7 @@
 
   <groupId>io.github.lead788</groupId>
   <artifactId>apick-api</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <packaging>jar</packaging>
 
   <name>APICK API client for Java</name>
