@@ -835,11 +835,6 @@ public final class ApickClient {
         return call("requestResidentRegistrationCho", params);
     }
 
-    /** POST /rest/req_gov24_bundle */
-    public ApickResult requestGov24Bundle(Map<String, ?> params) {
-        return call("requestGov24Bundle", params);
-    }
-
     /** POST /rest/req_vehicle_register_doc */
     public ApickResult requestVehicleRegisterDoc(Map<String, ?> params) {
         return call("requestVehicleRegisterDoc", params);
@@ -848,16 +843,6 @@ public final class ApickClient {
     /** POST /rest/req_nps_bundle */
     public ApickResult requestNpsBundle(Map<String, ?> params) {
         return call("requestNpsBundle", params);
-    }
-
-    /** POST /rest/req_hometax_bundle */
-    public ApickResult requestHometaxBundle(Map<String, ?> params) {
-        return call("requestHometaxBundle", params);
-    }
-
-    /** POST /rest/req_hometax_biz_bundle */
-    public ApickResult requestHometaxBizBundle(Map<String, ?> params) {
-        return call("requestHometaxBizBundle", params);
     }
 
     /** POST /rest/req_efine_license_info */

@@ -1,1762 +1,1738 @@
 [
- {
-  "name": "businessDetails",
-  "endpoint": "/rest/biz_detail",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "ventureBusiness",
-  "endpoint": "/rest/venture_biz_info",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "ecommerceRegistration",
-  "endpoint": "/rest/ecommerce_registration",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 25000
- },
- {
-  "name": "trackParcel",
-  "endpoint": "/rest/parcel_tracking",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "trackParcelAuto",
-  "endpoint": "/rest/parcel_tracking_auto",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "validateEmail",
-  "endpoint": "/rest/check_email_valid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "validatePhone",
-  "endpoint": "/rest/check_phone_valid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "holidays",
-  "endpoint": "/rest/holiday_info",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "searchAddress",
-  "endpoint": "/rest/search_juso",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "vehicleModelInfo",
-  "endpoint": "/rest/vehicle_model_info",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "vehicleCatalog",
-  "endpoint": "/rest/vehicle_catalog",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "ocr",
-  "endpoint": "/rest/ocr",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "readBusinessDocument",
-  "endpoint": "/rest/business_doc_ocr",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 40000
- },
- {
-  "name": "faceSimilarity",
-  "endpoint": "/rest/face_similarity",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 65000
- },
- {
-  "name": "maskResidentNumber",
-  "endpoint": "/rest/hide_rrn",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "maskResidenceCard",
-  "endpoint": "/rest/identity_document_residence_card",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "maskPassport",
-  "endpoint": "/rest/identity_document_passport",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "maskIdCard",
-  "endpoint": "/rest/identity_document_id_card",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "maskDriverLicense",
-  "endpoint": "/rest/identity_document_driver_license",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "dnsLookup",
-  "endpoint": "/rest/nslookup",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 16000
- },
- {
-  "name": "geolocate",
-  "endpoint": "/rest/location",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "whois",
-  "endpoint": "/rest/whois",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "googleSearch",
-  "endpoint": "/rest/google_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "googleImageSearch",
-  "endpoint": "/rest/google_image_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "googleNewsSearch",
-  "endpoint": "/rest/google_news_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "googleShoppingSearch",
-  "endpoint": "/rest/google_shopping_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "googleMapsSearch",
-  "endpoint": "/rest/google_maps_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 100000
- },
- {
-  "name": "googleRankCheck",
-  "endpoint": "/rest/google_rank_check",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 50000
- },
- {
-  "name": "instagramProfile",
-  "endpoint": "/rest/instagram_profile",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "instagramPost",
-  "endpoint": "/rest/instagram_post",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "tiktokProfile",
-  "endpoint": "/rest/tiktok_profile",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "amazonProduct",
-  "endpoint": "/rest/amazon_product",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "xProfile",
-  "endpoint": "/rest/x_profile",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "xPost",
-  "endpoint": "/rest/x_post",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "coupangProduct",
-  "endpoint": "/rest/coupang_product",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "naverShoppingProduct",
-  "endpoint": "/rest/naver_shopping_product",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "linkedinProfile",
-  "endpoint": "/rest/linkedin_profile",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "linkedinCompany",
-  "endpoint": "/rest/linkedin_company",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "linkedinJob",
-  "endpoint": "/rest/linkedin_job",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 110000
- },
- {
-  "name": "courtAuction",
-  "endpoint": "/rest/court_auction",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "courtAuctionSearch",
-  "endpoint": "/rest/court_auction_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "courtAuctionChanges",
-  "endpoint": "/rest/court_auction_changes",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "courtAuctionPhotos",
-  "endpoint": "/rest/court_auction_photos",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "courtAuctionDocs",
-  "endpoint": "/rest/court_auction_docs",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "courtAuctionDocsStatus",
-  "endpoint": "/rest/court_auction_docs/status",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "courtAuctionJob",
-  "endpoint": "/rest/court_auction_jobs",
-  "output": "json",
-  "method": "GET",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "courtAuctionJobFile",
-  "endpoint": "/rest/court_auction_jobs",
-  "output": "binary",
-  "method": "GET",
-  "json": false,
-  "timeoutMs": 120000
- },
- {
-  "name": "bidNotice",
-  "endpoint": "/rest/bid_notice",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "bidAward",
-  "endpoint": "/rest/bid_award",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "dartDisclosure",
-  "endpoint": "/rest/dart_disclosure",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "dartCompany",
-  "endpoint": "/rest/dart_company",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "dartFinancials",
-  "endpoint": "/rest/dart_financials",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "rtmsTrade",
-  "endpoint": "/rest/rtms_trade",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "rtmsRent",
-  "endpoint": "/rest/rtms_rent",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "registryDocVerify",
-  "endpoint": "/rest/registry_doc_verify",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "corpFinance",
-  "endpoint": "/rest/corp_finance",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "buildingRegister",
-  "endpoint": "/rest/bldrgst",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "appReviews",
-  "endpoint": "/rest/app_reviews",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "vehicleEmission",
-  "endpoint": "/rest/vehicle_emission",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 25000
- },
- {
-  "name": "exchangeRate",
-  "endpoint": "/rest/exchange_rate",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 25000
- },
- {
-  "name": "vehicleRecall",
-  "endpoint": "/rest/vehicle_recall",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "hipassUnpaid",
-  "endpoint": "/rest/hipass_unpaid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "vehicleTaxCalc",
-  "endpoint": "/rest/vehicle_tax_calc",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 15000
- },
- {
-  "name": "geoStandardize",
-  "endpoint": "/rest/geo_standardize",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "geoBatchGeocode",
-  "endpoint": "/rest/geo_batch_geocode",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 35000
- },
- {
-  "name": "geoReverse",
-  "endpoint": "/rest/geo_reverse",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 25000
- },
- {
-  "name": "geoAddressSearch",
-  "endpoint": "/rest/geo_address_search",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "geoPlaceSearch",
-  "endpoint": "/rest/geo_place_search",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "geoAdminCode",
-  "endpoint": "/rest/geo_admin_code",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 25000
- },
- {
-  "name": "geoCompareAddress",
-  "endpoint": "/rest/geo_compare_address",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 35000
- },
- {
-  "name": "geoMeasure",
-  "endpoint": "/rest/geo_measure",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 25000
- },
- {
-  "name": "geoGeojsonAnalyze",
-  "endpoint": "/rest/geo_geojson_analyze",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 25000
- },
- {
-  "name": "geoAddressQuality",
-  "endpoint": "/rest/geo_address_quality",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 35000
- },
- {
-  "name": "geoAddressAutocomplete",
-  "endpoint": "/rest/geo_address_autocomplete",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 25000
- },
- {
-  "name": "geoDistrictBoundary",
-  "endpoint": "/rest/geo_district_boundary",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 35000
- },
- {
-  "name": "geoNeighborhood",
-  "endpoint": "/rest/geo_neighborhood",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 35000
- },
- {
-  "name": "registryRealestateSearch",
-  "endpoint": "/rest/registry_realestate_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 125000
- },
- {
-  "name": "registryCorporateSearch",
-  "endpoint": "/rest/registry_corporate_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 125000
- },
- {
-  "name": "createRegistryRealestateJob",
-  "endpoint": "/rest/registry_realestate_jobs",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 200000
- },
- {
-  "name": "createRegistryCorporateJob",
-  "endpoint": "/rest/registry_corporate_jobs",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 200000
- },
- {
-  "name": "screenshot",
-  "endpoint": "/rest/url_screenshot",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 75000
- },
- {
-  "name": "youtubeMetadata",
-  "endpoint": "/rest/youtube_metadata",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeThumbnail",
-  "endpoint": "/rest/youtube_thumbnail",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeSubtitleList",
-  "endpoint": "/rest/youtube_subtitle_list",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeSubtitle",
-  "endpoint": "/rest/youtube_subtitle",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeSearch",
-  "endpoint": "/rest/youtube_search",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeChannel",
-  "endpoint": "/rest/youtube_channel",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubePlaylist",
-  "endpoint": "/rest/youtube_playlist",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeHashtag",
-  "endpoint": "/rest/youtube_hashtag",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "youtubeComments",
-  "endpoint": "/rest/youtube_comments",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 120000
- },
- {
-  "name": "createTtsJob",
-  "endpoint": "/rest/tts/jobs",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "createVideoJob",
-  "endpoint": "/rest/seedance/jobs",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "htmlToPdf",
-  "endpoint": "/rest/html_to_pdf",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 25000
- },
- {
-  "name": "documentCreate",
-  "endpoint": "/rest/document_create",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentList",
-  "endpoint": "/rest/document_list",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentGet",
-  "endpoint": "/rest/document_get",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentUpdate",
-  "endpoint": "/rest/document_update",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentDelete",
-  "endpoint": "/rest/document_delete",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentAiWrite",
-  "endpoint": "/rest/document_ai_write",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 65000
- },
- {
-  "name": "documentQuote",
-  "endpoint": "/rest/document_quote",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentDownload",
-  "endpoint": "/rest/document_download",
-  "output": "binary",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 30000
- },
- {
-  "name": "documentQuota",
-  "endpoint": "/rest/document_quota",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentTemplate",
-  "endpoint": "/rest/document_template",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentTemplates",
-  "endpoint": "/rest/document_templates",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentAssist",
-  "endpoint": "/rest/document_assist",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 65000
- },
- {
-  "name": "documentReview",
-  "endpoint": "/rest/document_review",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 65000
- },
- {
-  "name": "documentAttachmentList",
-  "endpoint": "/rest/document_attachment_list",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentAttachmentAdd",
-  "endpoint": "/rest/document_attachment_add",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentAttachmentRemove",
-  "endpoint": "/rest/document_attachment_remove",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentDownloadBundle",
-  "endpoint": "/rest/document_download_bundle",
-  "output": "binary",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentDownloadPdf",
-  "endpoint": "/rest/document_download_pdf",
-  "output": "binary",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowQuote",
-  "endpoint": "/rest/document_workflow_quote",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowStart",
-  "endpoint": "/rest/document_workflow_start",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowGet",
-  "endpoint": "/rest/document_workflow_get",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowAnswer",
-  "endpoint": "/rest/document_workflow_answer",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowApply",
-  "endpoint": "/rest/document_workflow_apply",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentWorkflowCancel",
-  "endpoint": "/rest/document_workflow_cancel",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentVerify",
-  "endpoint": "/rest/document_verify",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "documentFinalize",
-  "endpoint": "/rest/document_finalize",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "formDocument",
-  "endpoint": "/rest/form_document",
-  "output": "binary",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 40000
- },
- {
-  "name": "formBundle",
-  "endpoint": "/rest/form_document_batch",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 120000
- },
- {
-  "name": "formList",
-  "endpoint": "/rest/form_list",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "formFields",
-  "endpoint": "/rest/form_fields",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "formPreview",
-  "endpoint": "/rest/form_preview",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 20000
- },
- {
-  "name": "formAiFill",
-  "endpoint": "/rest/form_ai_fill",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 45000
- },
- {
-  "name": "jsonToExcel",
-  "endpoint": "/rest/json_to_excel",
-  "output": "binary",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 45000
- },
- {
-  "name": "summarize",
-  "endpoint": "/rest/llm/text_summary",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 75000
- },
- {
-  "name": "polish",
-  "endpoint": "/rest/llm/text_polish",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 105000
- },
- {
-  "name": "generateImages",
-  "endpoint": "/rest/image-generation/generate",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 190000
- },
- {
-  "name": "requestEmployment",
-  "endpoint": "/rest/req_employment",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestPersonalIncome",
-  "endpoint": "/rest/req_personal_income",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsJoinHistory",
-  "endpoint": "/rest/req_nps_join_history",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsDeductionCert",
-  "endpoint": "/rest/req_nps_deduction_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsCareerHistory",
-  "endpoint": "/rest/req_nps_career_history",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsJoinCert",
-  "endpoint": "/rest/req_nps_join_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsCareerCert",
-  "endpoint": "/rest/req_nps_career_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsLumpSumCert",
-  "endpoint": "/rest/req_nps_lump_sum_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsRehabilitationCert",
-  "endpoint": "/rest/req_nps_rehabilitation_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsPensionTaxCert",
-  "endpoint": "/rest/req_nps_pension_tax_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsPensionPaymentCert",
-  "endpoint": "/rest/req_nps_pension_payment_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsMemberCert",
-  "endpoint": "/rest/req_nps_member_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsPaidCert",
-  "endpoint": "/rest/req_nps_paid_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsContributionUnpaidCert",
-  "endpoint": "/rest/req_nps_contribution_unpaid_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestDrivingLicense",
-  "endpoint": "/rest/req_driving_license",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestHealthCheckup",
-  "endpoint": "/rest/req_health_checkup",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestCashReceiptDeduction",
-  "endpoint": "/rest/req_cash_receipt_deduction",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestTaxReturnHistory",
-  "endpoint": "/rest/req_tax_return_history",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestIncomeAmountCert",
-  "endpoint": "/rest/req_income_amount_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestPensionCreditCert",
-  "endpoint": "/rest/req_pension_credit_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestFactCert",
-  "endpoint": "/rest/req_fact_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestTaxClearanceCert",
-  "endpoint": "/rest/req_tax_clearance_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestIncomeCertBundle",
-  "endpoint": "/rest/req_income_cert_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestBusinessCertBundle",
-  "endpoint": "/rest/req_business_cert_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestBusinessRegistrationCert",
-  "endpoint": "/rest/req_business_registration_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestVatTaxBaseCert",
-  "endpoint": "/rest/req_vat_tax_base_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestFinancialStatementCert",
-  "endpoint": "/rest/req_financial_statement_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestClosureCert",
-  "endpoint": "/rest/req_closure_cert",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestResidentRegistration",
-  "endpoint": "/rest/req_resident_registration",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestResidentRegistrationCho",
-  "endpoint": "/rest/req_resident_registration_cho",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestGov24Bundle",
-  "endpoint": "/rest/req_gov24_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestVehicleRegisterDoc",
-  "endpoint": "/rest/req_vehicle_register_doc",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNpsBundle",
-  "endpoint": "/rest/req_nps_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestHometaxBundle",
-  "endpoint": "/rest/req_hometax_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestHometaxBizBundle",
-  "endpoint": "/rest/req_hometax_biz_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestEfineLicenseInfo",
-  "endpoint": "/rest/req_efine_license_info",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfinePenaltyPoints",
-  "endpoint": "/rest/req_efine_penalty_points",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineLicenseSuspension",
-  "endpoint": "/rest/req_efine_license_suspension",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineLicenseIncapacity",
-  "endpoint": "/rest/req_efine_license_incapacity",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineInternationalLicense",
-  "endpoint": "/rest/req_efine_international_license",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineMuinList",
-  "endpoint": "/rest/req_efine_muin_list",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineFineUnpaid",
-  "endpoint": "/rest/req_efine_fine_unpaid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineFinePaid",
-  "endpoint": "/rest/req_efine_fine_paid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfinePenaltyUnpaid",
-  "endpoint": "/rest/req_efine_penalty_unpaid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfinePenaltyPaid",
-  "endpoint": "/rest/req_efine_penalty_paid",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineViolationCheck",
-  "endpoint": "/rest/req_efine_violation_check",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineAccidentConfirm",
-  "endpoint": "/rest/req_efine_accident_confirm",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestEfineBundle",
-  "endpoint": "/rest/req_efine_bundle",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 60000
- },
- {
-  "name": "requestEmploymentInsuranceBurden",
-  "endpoint": "/rest/req_employment_insurance_burden",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestGwangjuWaterBill",
-  "endpoint": "/rest/req_gwangju_water_bill",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestTechCertVerify",
-  "endpoint": "/rest/req_tech_cert_verify",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestSocialInsuranceWorkplace",
-  "endpoint": "/rest/req_social_insurance_workplace",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestNhisPremiumStatus",
-  "endpoint": "/rest/req_nhis_premium_status",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestAccidentFree7y",
-  "endpoint": "/rest/req_accident_free_7y",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestFranchiseSalesTotal",
-  "endpoint": "/rest/req_franchise_sales_total",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestBizPurchaseTotal",
-  "endpoint": "/rest/req_biz_purchase_total",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestConsumerUsageTotal",
-  "endpoint": "/rest/req_consumer_usage_total",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestStandardPayHistory",
-  "endpoint": "/rest/req_standard_pay_history",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestPassportStatus",
-  "endpoint": "/rest/req_passport_status",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "requestPassportHistory",
-  "endpoint": "/rest/req_passport_history",
-  "output": "json",
-  "method": "POST",
-  "json": false,
-  "timeoutMs": 35000
- },
- {
-  "name": "webScrape",
-  "endpoint": "/rest/web_scrape",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webReader",
-  "endpoint": "/rest/web_reader",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webMap",
-  "endpoint": "/rest/web_map",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webLinks",
-  "endpoint": "/rest/web_links",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "webMetadata",
-  "endpoint": "/rest/web_metadata",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 60000
- },
- {
-  "name": "webSitemap",
-  "endpoint": "/rest/web_sitemap",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webParsePdf",
-  "endpoint": "/rest/web_parse_pdf",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webDiff",
-  "endpoint": "/rest/web_diff",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "webExtract",
-  "endpoint": "/rest/web_extract",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 120000
- },
- {
-  "name": "webSiteSearch",
-  "endpoint": "/rest/web_site_search",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 120000
- },
- {
-  "name": "webSearch",
-  "endpoint": "/rest/web_search",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "webCrawl",
-  "endpoint": "/rest/web_crawl",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "webBatchScrape",
-  "endpoint": "/rest/web_batch_scrape",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "priceWatch",
-  "endpoint": "/rest/price_watch",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "subsidyProgram",
-  "endpoint": "/rest/subsidy_program",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "companyNews",
-  "endpoint": "/rest/company_news",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "realestateNews",
-  "endpoint": "/rest/realestate_news",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "getWebJob",
-  "endpoint": "/rest/web_jobs/status",
-  "output": "json",
-  "method": "GET",
-  "json": false,
-  "timeoutMs": 30000
- },
- {
-  "name": "webLlmstxt",
-  "endpoint": "/rest/web_llmstxt",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 150000
- },
- {
-  "name": "webResearch",
-  "endpoint": "/rest/web_research",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 200000
- },
- {
-  "name": "firecrawlScrape",
-  "endpoint": "/rest/v1/scrape",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "firecrawlMap",
-  "endpoint": "/rest/v1/map",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "firecrawlCrawl",
-  "endpoint": "/rest/v1/crawl",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "firecrawlSearch",
-  "endpoint": "/rest/v1/search",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 120000
- },
- {
-  "name": "firecrawlBatchScrape",
-  "endpoint": "/rest/v1/batch/scrape",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "firecrawlExtract",
-  "endpoint": "/rest/v1/extract",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 180000
- },
- {
-  "name": "jinaSearch",
-  "endpoint": "/rest/jina/search",
-  "output": "json",
-  "method": "GET",
-  "json": false,
-  "timeoutMs": 120000
- },
- {
-  "name": "firecrawlLlmstxt",
-  "endpoint": "/rest/v2/llmstxt",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 150000
- },
- {
-  "name": "firecrawlDeepResearch",
-  "endpoint": "/rest/v2/deep-research",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 200000
- },
- {
-  "name": "jinaReaderPost",
-  "endpoint": "/rest/r",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 90000
- },
- {
-  "name": "jinaDeepSearch",
-  "endpoint": "/rest/deepsearch/v1/chat/completions",
-  "output": "json",
-  "method": "POST",
-  "json": true,
-  "timeoutMs": 200000
- }
+  {
+    "name": "businessDetails",
+    "endpoint": "/rest/biz_detail",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "ventureBusiness",
+    "endpoint": "/rest/venture_biz_info",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "ecommerceRegistration",
+    "endpoint": "/rest/ecommerce_registration",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "trackParcel",
+    "endpoint": "/rest/parcel_tracking",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "trackParcelAuto",
+    "endpoint": "/rest/parcel_tracking_auto",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "validateEmail",
+    "endpoint": "/rest/check_email_valid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "validatePhone",
+    "endpoint": "/rest/check_phone_valid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "holidays",
+    "endpoint": "/rest/holiday_info",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "searchAddress",
+    "endpoint": "/rest/search_juso",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "vehicleModelInfo",
+    "endpoint": "/rest/vehicle_model_info",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "vehicleCatalog",
+    "endpoint": "/rest/vehicle_catalog",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "ocr",
+    "endpoint": "/rest/ocr",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "readBusinessDocument",
+    "endpoint": "/rest/business_doc_ocr",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "faceSimilarity",
+    "endpoint": "/rest/face_similarity",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 65000
+  },
+  {
+    "name": "maskResidentNumber",
+    "endpoint": "/rest/hide_rrn",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "maskResidenceCard",
+    "endpoint": "/rest/identity_document_residence_card",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "maskPassport",
+    "endpoint": "/rest/identity_document_passport",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "maskIdCard",
+    "endpoint": "/rest/identity_document_id_card",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "maskDriverLicense",
+    "endpoint": "/rest/identity_document_driver_license",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "dnsLookup",
+    "endpoint": "/rest/nslookup",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 16000
+  },
+  {
+    "name": "geolocate",
+    "endpoint": "/rest/location",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "whois",
+    "endpoint": "/rest/whois",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "googleSearch",
+    "endpoint": "/rest/google_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "googleImageSearch",
+    "endpoint": "/rest/google_image_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "googleNewsSearch",
+    "endpoint": "/rest/google_news_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "googleShoppingSearch",
+    "endpoint": "/rest/google_shopping_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "googleMapsSearch",
+    "endpoint": "/rest/google_maps_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 100000
+  },
+  {
+    "name": "googleRankCheck",
+    "endpoint": "/rest/google_rank_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 50000
+  },
+  {
+    "name": "instagramProfile",
+    "endpoint": "/rest/instagram_profile",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "instagramPost",
+    "endpoint": "/rest/instagram_post",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "tiktokProfile",
+    "endpoint": "/rest/tiktok_profile",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "amazonProduct",
+    "endpoint": "/rest/amazon_product",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "xProfile",
+    "endpoint": "/rest/x_profile",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "xPost",
+    "endpoint": "/rest/x_post",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "coupangProduct",
+    "endpoint": "/rest/coupang_product",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "naverShoppingProduct",
+    "endpoint": "/rest/naver_shopping_product",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "linkedinProfile",
+    "endpoint": "/rest/linkedin_profile",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "linkedinCompany",
+    "endpoint": "/rest/linkedin_company",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "linkedinJob",
+    "endpoint": "/rest/linkedin_job",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 110000
+  },
+  {
+    "name": "courtAuction",
+    "endpoint": "/rest/court_auction",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "courtAuctionSearch",
+    "endpoint": "/rest/court_auction_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "courtAuctionChanges",
+    "endpoint": "/rest/court_auction_changes",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "courtAuctionPhotos",
+    "endpoint": "/rest/court_auction_photos",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "courtAuctionDocs",
+    "endpoint": "/rest/court_auction_docs",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "courtAuctionDocsStatus",
+    "endpoint": "/rest/court_auction_docs/status",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "courtAuctionJob",
+    "endpoint": "/rest/court_auction_jobs",
+    "output": "json",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "courtAuctionJobFile",
+    "endpoint": "/rest/court_auction_jobs",
+    "output": "binary",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "bidNotice",
+    "endpoint": "/rest/bid_notice",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "bidAward",
+    "endpoint": "/rest/bid_award",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "dartDisclosure",
+    "endpoint": "/rest/dart_disclosure",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "dartCompany",
+    "endpoint": "/rest/dart_company",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "dartFinancials",
+    "endpoint": "/rest/dart_financials",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "rtmsTrade",
+    "endpoint": "/rest/rtms_trade",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "rtmsRent",
+    "endpoint": "/rest/rtms_rent",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "registryDocVerify",
+    "endpoint": "/rest/registry_doc_verify",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "corpFinance",
+    "endpoint": "/rest/corp_finance",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "buildingRegister",
+    "endpoint": "/rest/bldrgst",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "appReviews",
+    "endpoint": "/rest/app_reviews",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "vehicleEmission",
+    "endpoint": "/rest/vehicle_emission",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "exchangeRate",
+    "endpoint": "/rest/exchange_rate",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "vehicleRecall",
+    "endpoint": "/rest/vehicle_recall",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "hipassUnpaid",
+    "endpoint": "/rest/hipass_unpaid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "vehicleTaxCalc",
+    "endpoint": "/rest/vehicle_tax_calc",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 15000
+  },
+  {
+    "name": "geoStandardize",
+    "endpoint": "/rest/geo_standardize",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "geoBatchGeocode",
+    "endpoint": "/rest/geo_batch_geocode",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "geoReverse",
+    "endpoint": "/rest/geo_reverse",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "geoAddressSearch",
+    "endpoint": "/rest/geo_address_search",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "geoPlaceSearch",
+    "endpoint": "/rest/geo_place_search",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "geoAdminCode",
+    "endpoint": "/rest/geo_admin_code",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "geoCompareAddress",
+    "endpoint": "/rest/geo_compare_address",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "geoMeasure",
+    "endpoint": "/rest/geo_measure",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "geoGeojsonAnalyze",
+    "endpoint": "/rest/geo_geojson_analyze",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "geoAddressQuality",
+    "endpoint": "/rest/geo_address_quality",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "geoAddressAutocomplete",
+    "endpoint": "/rest/geo_address_autocomplete",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "geoDistrictBoundary",
+    "endpoint": "/rest/geo_district_boundary",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "geoNeighborhood",
+    "endpoint": "/rest/geo_neighborhood",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "registryRealestateSearch",
+    "endpoint": "/rest/registry_realestate_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 125000
+  },
+  {
+    "name": "registryCorporateSearch",
+    "endpoint": "/rest/registry_corporate_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 125000
+  },
+  {
+    "name": "createRegistryRealestateJob",
+    "endpoint": "/rest/registry_realestate_jobs",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 200000
+  },
+  {
+    "name": "createRegistryCorporateJob",
+    "endpoint": "/rest/registry_corporate_jobs",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 200000
+  },
+  {
+    "name": "screenshot",
+    "endpoint": "/rest/url_screenshot",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 75000
+  },
+  {
+    "name": "youtubeMetadata",
+    "endpoint": "/rest/youtube_metadata",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeThumbnail",
+    "endpoint": "/rest/youtube_thumbnail",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeSubtitleList",
+    "endpoint": "/rest/youtube_subtitle_list",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeSubtitle",
+    "endpoint": "/rest/youtube_subtitle",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeSearch",
+    "endpoint": "/rest/youtube_search",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeChannel",
+    "endpoint": "/rest/youtube_channel",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubePlaylist",
+    "endpoint": "/rest/youtube_playlist",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeHashtag",
+    "endpoint": "/rest/youtube_hashtag",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "youtubeComments",
+    "endpoint": "/rest/youtube_comments",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "createTtsJob",
+    "endpoint": "/rest/tts/jobs",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "createVideoJob",
+    "endpoint": "/rest/seedance/jobs",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "htmlToPdf",
+    "endpoint": "/rest/html_to_pdf",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 25000
+  },
+  {
+    "name": "documentCreate",
+    "endpoint": "/rest/document_create",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentList",
+    "endpoint": "/rest/document_list",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentGet",
+    "endpoint": "/rest/document_get",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentUpdate",
+    "endpoint": "/rest/document_update",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentDelete",
+    "endpoint": "/rest/document_delete",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentAiWrite",
+    "endpoint": "/rest/document_ai_write",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 65000
+  },
+  {
+    "name": "documentQuote",
+    "endpoint": "/rest/document_quote",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentDownload",
+    "endpoint": "/rest/document_download",
+    "output": "binary",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "documentQuota",
+    "endpoint": "/rest/document_quota",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentTemplate",
+    "endpoint": "/rest/document_template",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentTemplates",
+    "endpoint": "/rest/document_templates",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentAssist",
+    "endpoint": "/rest/document_assist",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 65000
+  },
+  {
+    "name": "documentReview",
+    "endpoint": "/rest/document_review",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 65000
+  },
+  {
+    "name": "documentAttachmentList",
+    "endpoint": "/rest/document_attachment_list",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentAttachmentAdd",
+    "endpoint": "/rest/document_attachment_add",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentAttachmentRemove",
+    "endpoint": "/rest/document_attachment_remove",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentDownloadBundle",
+    "endpoint": "/rest/document_download_bundle",
+    "output": "binary",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentDownloadPdf",
+    "endpoint": "/rest/document_download_pdf",
+    "output": "binary",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowQuote",
+    "endpoint": "/rest/document_workflow_quote",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowStart",
+    "endpoint": "/rest/document_workflow_start",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowGet",
+    "endpoint": "/rest/document_workflow_get",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowAnswer",
+    "endpoint": "/rest/document_workflow_answer",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowApply",
+    "endpoint": "/rest/document_workflow_apply",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentWorkflowCancel",
+    "endpoint": "/rest/document_workflow_cancel",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentVerify",
+    "endpoint": "/rest/document_verify",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "documentFinalize",
+    "endpoint": "/rest/document_finalize",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "formDocument",
+    "endpoint": "/rest/form_document",
+    "output": "binary",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 40000
+  },
+  {
+    "name": "formBundle",
+    "endpoint": "/rest/form_document_batch",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "formList",
+    "endpoint": "/rest/form_list",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "formFields",
+    "endpoint": "/rest/form_fields",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "formPreview",
+    "endpoint": "/rest/form_preview",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 20000
+  },
+  {
+    "name": "formAiFill",
+    "endpoint": "/rest/form_ai_fill",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "jsonToExcel",
+    "endpoint": "/rest/json_to_excel",
+    "output": "binary",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 45000
+  },
+  {
+    "name": "summarize",
+    "endpoint": "/rest/llm/text_summary",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 75000
+  },
+  {
+    "name": "polish",
+    "endpoint": "/rest/llm/text_polish",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 105000
+  },
+  {
+    "name": "generateImages",
+    "endpoint": "/rest/image-generation/generate",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 190000
+  },
+  {
+    "name": "requestEmployment",
+    "endpoint": "/rest/req_employment",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestPersonalIncome",
+    "endpoint": "/rest/req_personal_income",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsJoinHistory",
+    "endpoint": "/rest/req_nps_join_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsDeductionCert",
+    "endpoint": "/rest/req_nps_deduction_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsCareerHistory",
+    "endpoint": "/rest/req_nps_career_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsJoinCert",
+    "endpoint": "/rest/req_nps_join_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsCareerCert",
+    "endpoint": "/rest/req_nps_career_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsLumpSumCert",
+    "endpoint": "/rest/req_nps_lump_sum_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsRehabilitationCert",
+    "endpoint": "/rest/req_nps_rehabilitation_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsPensionTaxCert",
+    "endpoint": "/rest/req_nps_pension_tax_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsPensionPaymentCert",
+    "endpoint": "/rest/req_nps_pension_payment_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsMemberCert",
+    "endpoint": "/rest/req_nps_member_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsPaidCert",
+    "endpoint": "/rest/req_nps_paid_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsContributionUnpaidCert",
+    "endpoint": "/rest/req_nps_contribution_unpaid_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestDrivingLicense",
+    "endpoint": "/rest/req_driving_license",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestHealthCheckup",
+    "endpoint": "/rest/req_health_checkup",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestCashReceiptDeduction",
+    "endpoint": "/rest/req_cash_receipt_deduction",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestTaxReturnHistory",
+    "endpoint": "/rest/req_tax_return_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestIncomeAmountCert",
+    "endpoint": "/rest/req_income_amount_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestPensionCreditCert",
+    "endpoint": "/rest/req_pension_credit_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestFactCert",
+    "endpoint": "/rest/req_fact_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestTaxClearanceCert",
+    "endpoint": "/rest/req_tax_clearance_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestIncomeCertBundle",
+    "endpoint": "/rest/req_income_cert_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestBusinessCertBundle",
+    "endpoint": "/rest/req_business_cert_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestBusinessRegistrationCert",
+    "endpoint": "/rest/req_business_registration_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestVatTaxBaseCert",
+    "endpoint": "/rest/req_vat_tax_base_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestFinancialStatementCert",
+    "endpoint": "/rest/req_financial_statement_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestClosureCert",
+    "endpoint": "/rest/req_closure_cert",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestResidentRegistration",
+    "endpoint": "/rest/req_resident_registration",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestResidentRegistrationCho",
+    "endpoint": "/rest/req_resident_registration_cho",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestVehicleRegisterDoc",
+    "endpoint": "/rest/req_vehicle_register_doc",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNpsBundle",
+    "endpoint": "/rest/req_nps_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineLicenseInfo",
+    "endpoint": "/rest/req_efine_license_info",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfinePenaltyPoints",
+    "endpoint": "/rest/req_efine_penalty_points",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineLicenseSuspension",
+    "endpoint": "/rest/req_efine_license_suspension",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineLicenseIncapacity",
+    "endpoint": "/rest/req_efine_license_incapacity",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineInternationalLicense",
+    "endpoint": "/rest/req_efine_international_license",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineMuinList",
+    "endpoint": "/rest/req_efine_muin_list",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineFineUnpaid",
+    "endpoint": "/rest/req_efine_fine_unpaid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineFinePaid",
+    "endpoint": "/rest/req_efine_fine_paid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfinePenaltyUnpaid",
+    "endpoint": "/rest/req_efine_penalty_unpaid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfinePenaltyPaid",
+    "endpoint": "/rest/req_efine_penalty_paid",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineViolationCheck",
+    "endpoint": "/rest/req_efine_violation_check",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineAccidentConfirm",
+    "endpoint": "/rest/req_efine_accident_confirm",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestEfineBundle",
+    "endpoint": "/rest/req_efine_bundle",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "requestEmploymentInsuranceBurden",
+    "endpoint": "/rest/req_employment_insurance_burden",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestGwangjuWaterBill",
+    "endpoint": "/rest/req_gwangju_water_bill",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestTechCertVerify",
+    "endpoint": "/rest/req_tech_cert_verify",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestSocialInsuranceWorkplace",
+    "endpoint": "/rest/req_social_insurance_workplace",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestNhisPremiumStatus",
+    "endpoint": "/rest/req_nhis_premium_status",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestAccidentFree7y",
+    "endpoint": "/rest/req_accident_free_7y",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestFranchiseSalesTotal",
+    "endpoint": "/rest/req_franchise_sales_total",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestBizPurchaseTotal",
+    "endpoint": "/rest/req_biz_purchase_total",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestConsumerUsageTotal",
+    "endpoint": "/rest/req_consumer_usage_total",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestStandardPayHistory",
+    "endpoint": "/rest/req_standard_pay_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestPassportStatus",
+    "endpoint": "/rest/req_passport_status",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "requestPassportHistory",
+    "endpoint": "/rest/req_passport_history",
+    "output": "json",
+    "method": "POST",
+    "json": false,
+    "timeoutMs": 35000
+  },
+  {
+    "name": "webScrape",
+    "endpoint": "/rest/web_scrape",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webReader",
+    "endpoint": "/rest/web_reader",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webMap",
+    "endpoint": "/rest/web_map",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webLinks",
+    "endpoint": "/rest/web_links",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "webMetadata",
+    "endpoint": "/rest/web_metadata",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 60000
+  },
+  {
+    "name": "webSitemap",
+    "endpoint": "/rest/web_sitemap",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webParsePdf",
+    "endpoint": "/rest/web_parse_pdf",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webDiff",
+    "endpoint": "/rest/web_diff",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "webExtract",
+    "endpoint": "/rest/web_extract",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "webSiteSearch",
+    "endpoint": "/rest/web_site_search",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "webSearch",
+    "endpoint": "/rest/web_search",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "webCrawl",
+    "endpoint": "/rest/web_crawl",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "webBatchScrape",
+    "endpoint": "/rest/web_batch_scrape",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "priceWatch",
+    "endpoint": "/rest/price_watch",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "subsidyProgram",
+    "endpoint": "/rest/subsidy_program",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "companyNews",
+    "endpoint": "/rest/company_news",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "realestateNews",
+    "endpoint": "/rest/realestate_news",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "getWebJob",
+    "endpoint": "/rest/web_jobs/status",
+    "output": "json",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 30000
+  },
+  {
+    "name": "webLlmstxt",
+    "endpoint": "/rest/web_llmstxt",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 150000
+  },
+  {
+    "name": "webResearch",
+    "endpoint": "/rest/web_research",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 200000
+  },
+  {
+    "name": "firecrawlScrape",
+    "endpoint": "/rest/v1/scrape",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "firecrawlMap",
+    "endpoint": "/rest/v1/map",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "firecrawlCrawl",
+    "endpoint": "/rest/v1/crawl",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "firecrawlSearch",
+    "endpoint": "/rest/v1/search",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "firecrawlBatchScrape",
+    "endpoint": "/rest/v1/batch/scrape",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "firecrawlExtract",
+    "endpoint": "/rest/v1/extract",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 180000
+  },
+  {
+    "name": "jinaSearch",
+    "endpoint": "/rest/jina/search",
+    "output": "json",
+    "method": "GET",
+    "json": false,
+    "timeoutMs": 120000
+  },
+  {
+    "name": "firecrawlLlmstxt",
+    "endpoint": "/rest/v2/llmstxt",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 150000
+  },
+  {
+    "name": "firecrawlDeepResearch",
+    "endpoint": "/rest/v2/deep-research",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 200000
+  },
+  {
+    "name": "jinaReaderPost",
+    "endpoint": "/rest/r",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 90000
+  },
+  {
+    "name": "jinaDeepSearch",
+    "endpoint": "/rest/deepsearch/v1/chat/completions",
+    "output": "json",
+    "method": "POST",
+    "json": true,
+    "timeoutMs": 200000
+  }
 ]

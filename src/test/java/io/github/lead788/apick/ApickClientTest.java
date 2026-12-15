@@ -87,7 +87,7 @@ class ApickClientTest {
 
     @Test
     void servicesTableIsComplete() {
-        assertEquals(220, ApickClient.services().size());
+        assertEquals(217, ApickClient.services().size());
         assertEquals("/rest/biz_detail", ApickClient.services().get("businessDetails").getEndpoint());
     }
 

@@ -2,7 +2,7 @@
 
 한국어 | [English](#english)
 
-[에이픽(APICK)](https://apick.app) RESTful API를 자바에서 호출하는 클라이언트입니다. 사업자 조회, 본인·신분증 확인, OCR, 택배 조회, 부동산·등기, 웹 페이지 읽기·검색·크롤링, AI 도구 등 220개 서비스를 한 클래스로 부릅니다. 외부 라이브러리 없이 `java.net.http` 만 씁니다(Java 11+).
+[에이픽(APICK)](https://apick.app) RESTful API를 자바에서 호출하는 클라이언트입니다. 사업자 조회, 본인·신분증 확인, OCR, 택배 조회, 부동산·등기, 웹 페이지 읽기·검색·크롤링, AI 도구 등 217개 서비스를 한 클래스로 부릅니다. 외부 라이브러리 없이 `java.net.http` 만 씁니다(Java 11+).
 
 > API 키는 직접 발급받아 넣어야 합니다. 이 라이브러리는 키를 포함하지 않습니다. 키 발급: <https://apick.app>
 
@@ -104,7 +104,7 @@ mvn -B verify            # 시험 포함 빌드
 
 ## English
 
-A dependency-free Java 11+ client for the [APICK](https://apick.app) RESTful API (220 services: Korean business lookup, identity checks, OCR, parcel tracking, real estate, web reading/search/crawl, AI tools). It uses only `java.net.http`.
+A dependency-free Java 11+ client for the [APICK](https://apick.app) RESTful API (217 services: Korean business lookup, identity checks, OCR, parcel tracking, real estate, web reading/search/crawl, AI tools). It uses only `java.net.http`.
 
 > You need your own API key. The library ships none. Get one at <https://apick.app>.
 

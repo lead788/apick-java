@@ -169,11 +169,8 @@ final class ApickServices {
         m.put("requestClosureCert", new ApickServiceDef("/rest/req_closure_cert", "json", "POST", false, 60000));
         m.put("requestResidentRegistration", new ApickServiceDef("/rest/req_resident_registration", "json", "POST", false, 35000));
         m.put("requestResidentRegistrationCho", new ApickServiceDef("/rest/req_resident_registration_cho", "json", "POST", false, 35000));
-        m.put("requestGov24Bundle", new ApickServiceDef("/rest/req_gov24_bundle", "json", "POST", false, 35000));
         m.put("requestVehicleRegisterDoc", new ApickServiceDef("/rest/req_vehicle_register_doc", "json", "POST", false, 35000));
         m.put("requestNpsBundle", new ApickServiceDef("/rest/req_nps_bundle", "json", "POST", false, 35000));
-        m.put("requestHometaxBundle", new ApickServiceDef("/rest/req_hometax_bundle", "json", "POST", false, 60000));
-        m.put("requestHometaxBizBundle", new ApickServiceDef("/rest/req_hometax_biz_bundle", "json", "POST", false, 60000));
         m.put("requestEfineLicenseInfo", new ApickServiceDef("/rest/req_efine_license_info", "json", "POST", false, 35000));
         m.put("requestEfinePenaltyPoints", new ApickServiceDef("/rest/req_efine_penalty_points", "json", "POST", false, 35000));
         m.put("requestEfineLicenseSuspension", new ApickServiceDef("/rest/req_efine_license_suspension", "json", "POST", false, 35000));
