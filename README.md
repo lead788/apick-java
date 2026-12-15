@@ -8,7 +8,23 @@
 
 ## 설치
 
-### JitPack (계정 필요 없음)
+### Maven Central
+
+```xml
+<dependency>
+  <groupId>io.github.lead788</groupId>
+  <artifactId>apick-api</artifactId>
+  <version>1.0.1</version>
+</dependency>
+```
+
+Gradle:
+
+```groovy
+dependencies { implementation 'io.github.lead788:apick-api:1.0.1' }
+```
+
+### JitPack (대안, 계정 필요 없음)
 
 ```xml
 <repositories>
@@ -30,18 +46,6 @@ Gradle:
 ```groovy
 repositories { maven { url 'https://jitpack.io' } }
 dependencies { implementation 'com.github.lead788:apick-java:1.0.1' }
-```
-
-### Maven Central
-
-`io.github.lead788:apick-api` 로 게시할 수 있도록 설정은 준비되어 있습니다. 게시가 끝나면 아래처럼 쓸 수 있습니다.
-
-```xml
-<dependency>
-  <groupId>io.github.lead788</groupId>
-  <artifactId>apick-api</artifactId>
-  <version>1.0.1</version>
-</dependency>
 ```
 
 ## 사용법
